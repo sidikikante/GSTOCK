@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Fiche_Conditionnement</class>
+ <widget class="QWidget" name="Fiche_Conditionnement">
+  <property name="windowModality">
+   <enum>Qt::WindowModal</enum>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>381</width>
+    <height>213</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>381</width>
+    <height>201</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>381</width>
+    <height>213</height>
+   </size>
+  </property>
+  <property name="sizeIncrement">
+   <size>
+    <width>0</width>
+    <height>0</height>
+   </size>
+  </property>
+  <property name="baseSize">
+   <size>
+    <width>0</width>
+    <height>0</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Fiche Entrepot</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>vente.ico</normaloff>vente.ico</iconset>
+  </property>
+  <widget class="QLabel" name="label_site">
+   <property name="geometry">
+    <rect>
+     <x>11</x>
+     <y>27</y>
+     <width>101</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Entrepot</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="Line_edit_Entrepot">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>26</y>
+     <width>311</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="inputMethodHints">
+    <set>Qt::ImhDate</set>
+   </property>
+  </widget>
+  <widget class="QTextEdit" name="Line_edit_Descrip_Entrepot">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>83</y>
+     <width>361</width>
+     <height>61</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_descrip_site">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>60</y>
+     <width>89</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Description:</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_ficheEntrepot_Annuler">
+   <property name="geometry">
+    <rect>
+     <x>260</x>
+     <y>180</y>
+     <width>93</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(217, 255, 238);
+</string>
+   </property>
+   <property name="text">
+    <string>Annuler</string>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>annuler.png</normaloff>
+     <normalon>annuler.png</normalon>annuler.png</iconset>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="Entrepot_ok">
+   <property name="geometry">
+    <rect>
+     <x>160</x>
+     <y>180</y>
+     <width>93</width>
+     <height>29</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(217, 255, 238);
+</string>
+   </property>
+   <property name="text">
+    <string>OK</string>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>ok.png</normaloff>ok.png</iconset>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="inconsbouton.qrc"/>
+ </resources>
+ <connections>
+  <connection>
+   <sender>pushButton_ficheEntrepot_Annuler</sender>
+   <signal>clicked()</signal>
+   <receiver>Fiche_Conditionnement</receiver>
+   <slot>close()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>287</x>
+     <y>194</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>105</x>
+     <y>-8</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>

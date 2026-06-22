@@ -1,0 +1,127 @@
+/* ==========================================
+   1. FENÊTRES ET CONTENANTS GENERAUX
+   ========================================== */
+QMainWindow, QDialog {
+    background-color: #121212; /* Noir asphalte très sombre */
+}
+
+/* Style de vos 4 cartes d'action principales */
+QFrame#carte_action {
+    background-color: #1E1E1E; /* Gris brique */
+    border: 1px solid #2D2D2D;
+    border-radius: 12px;
+}
+
+QFrame#carte_action:hover {
+    background-color: #242424;
+    border: 1px solid #FFCC00; /* Allumage Jaune Taxi au survol */
+}
+
+/* Barre latérale ou panneaux d'information */
+QFrame#sidebar {
+    background-color: #0A0A0A;
+    border-right: 1px solid #222222;
+}
+
+/* ==========================================
+   2. TEXTES ET TITRES (QLABEL)
+   ========================================== */
+QLabel {
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
+
+QLabel#titre_carte {
+    font-weight: bold;
+    font-size: 15px;
+    color: #FFCC00; /* Titres de cartes directement en Jaune */
+}
+
+QLabel#sous_titre {
+    color: #A0A0A0;
+    font-size: 11px;
+}
+
+/* ==========================================
+   3. CHAMP DE SAISIE ET RECHERCHE (QLINEEDIT)
+   ========================================== */
+QLineEdit {
+    background-color: #1E1E1E;
+    color: #FFFFFF;
+    border: 1px solid #3E3E3E;
+    border-radius: 6px;
+    padding: 6px 10px;
+    selection-background-color: #FFCC00;
+    selection-color: #000000;
+}
+
+QLineEdit:focus {
+    border: 1px solid #FFCC00; /* Le champ s'entoure de jaune quand on tape dedans */
+}
+
+/* ==========================================
+   4. LES BOUTONS CLASSIQUES (QPUSHBUTTON)
+   ========================================== */
+QPushButton {
+    background-color: #1E1E1E;
+    color: #FFFFFF;
+    border: 1px solid #3E3E3E;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background-color: #2D2D2D;
+    border: 1px solid #FFFFFF;
+}
+
+/* Bouton d'action prioritaire (ex: "Enregistrer le produit") */
+QPushButton#btn_principal {
+    background-color: #FFCC00;
+    color: #000000;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton#btn_principal:hover {
+    background-color: #E6B800;
+}
+
+/* ==========================================
+   5. LES TABLEAUX D'INVENTAIRE (QTABLEVIEW / QTREEVIEW)
+   ========================================== */
+QTableView {
+    background-color: #1E1E1E;
+    color: #FFFFFF;
+    gridline-color: #2D2D2D;
+    border: 1px solid #2D2D2D;
+    border-radius: 8px;
+    selection-background-color: #FFCC00;
+    selection-color: #000000;
+}
+
+/* En-tête du tableau (Nom, Code-barres, Prix...) */
+QHeaderView::section {
+    background-color: #0A0A0A;
+    color: #A0A0A0;
+    padding: 6px;
+    border: none;
+    border-bottom: 1px solid #2D2D2D;
+    font-weight: bold;
+}
+
+/* Barre de défilement (Scrollbar) pour rester dans le thème sombre */
+QScrollBar:vertical {
+    border: none;
+    background: #121212;
+    width: 10px;
+}
+QScrollBar::handle:vertical {
+    background: #333333;
+    border-radius: 5px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #FFCC00;
+}
