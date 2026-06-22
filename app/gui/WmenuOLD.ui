@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Menuprincipal</class>
+ <widget class="QMainWindow" name="Menuprincipal">
+  <property name="windowModality">
+   <enum>Qt::WindowModal</enum>
+  </property>
+  <property name="enabled">
+   <bool>true</bool>
+  </property>
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>802</width>
+    <height>583</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Menu Principal</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>:/iconb/icons8-boutique-50.png</normaloff>
+    <normalon>vente.ico</normalon>:/iconb/icons8-boutique-50.png</iconset>
+  </property>
+  <property name="whatsThis">
+   <string notr="true"/>
+  </property>
+  <property name="layoutDirection">
+   <enum>Qt::LeftToRight</enum>
+  </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
+  <property name="locale">
+   <locale language="French" country="Guinea"/>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>802</width>
+     <height>27</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+     <weight>50</weight>
+     <bold>false</bold>
+    </font>
+   </property>
+   <widget class="QMenu" name="menuedfedf">
+    <property name="title">
+     <string>Fichier</string>
+    </property>
+    <addaction name="actionFermer"/>
+   </widget>
+   <widget class="QMenu" name="menuTraitement">
+    <property name="title">
+     <string>Traitement</string>
+    </property>
+    <addaction name="actionEntr_e_Stock"/>
+    <addaction name="separator"/>
+    <addaction name="actionSorties_Stock"/>
+    <addaction name="separator"/>
+    <addaction name="actionRapports"/>
+   </widget>
+   <widget class="QMenu" name="menuStructure">
+    <property name="title">
+     <string>Structure</string>
+    </property>
+    <addaction name="actionFamille"/>
+    <addaction name="separator"/>
+    <addaction name="actionSite"/>
+    <addaction name="separator"/>
+    <addaction name="actionArticle"/>
+   </widget>
+   <widget class="QMenu" name="menuParametres">
+    <property name="title">
+     <string>Parametres</string>
+    </property>
+    <addaction name="actionEntrepot"/>
+    <addaction name="separator"/>
+    <addaction name="actionJustificatif"/>
+    <addaction name="separator"/>
+    <addaction name="actionConditionnement"/>
+   </widget>
+   <addaction name="menuedfedf"/>
+   <addaction name="menuTraitement"/>
+   <addaction name="menuStructure"/>
+   <addaction name="menuParametres"/>
+  </widget>
+  <action name="actionFermer">
+   <property name="text">
+    <string>Fermer</string>
+   </property>
+  </action>
+  <action name="actionEntr_e_Stock">
+   <property name="text">
+    <string>Entrée Stock</string>
+   </property>
+  </action>
+  <action name="actionSorties_Stock">
+   <property name="text">
+    <string>Sorties Stock</string>
+   </property>
+  </action>
+  <action name="actionRapports">
+   <property name="text">
+    <string>Rapports</string>
+   </property>
+  </action>
+  <action name="actionArticle">
+   <property name="icon">
+    <iconset>
+     <normaloff>Article.png</normaloff>
+     <normalon>:/icon/Article.png</normalon>Article.png</iconset>
+   </property>
+   <property name="text">
+    <string>Article</string>
+   </property>
+  </action>
+  <action name="actionSite">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>site.png</normaloff>site.png</iconset>
+   </property>
+   <property name="text">
+    <string>Site</string>
+   </property>
+  </action>
+  <action name="actionEntrepot">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>:/icon/entrepot.png</normaloff>
+     <normalon>entrepot.png</normalon>:/icon/entrepot.png</iconset>
+   </property>
+   <property name="text">
+    <string>Entrepot</string>
+   </property>
+  </action>
+  <action name="actionJustificatif">
+   <property name="icon">
+    <iconset>
+     <normaloff>justifif.png</normaloff>justifif.png</iconset>
+   </property>
+   <property name="text">
+    <string>Justificatif</string>
+   </property>
+  </action>
+  <action name="actionConditionnement">
+   <property name="icon">
+    <iconset>
+     <normaloff>conditionnement.png</normaloff>conditionnement.png</iconset>
+   </property>
+   <property name="text">
+    <string>Conditionnement</string>
+   </property>
+  </action>
+  <action name="actionFamille">
+   <property name="icon">
+    <iconset>
+     <normaloff>famille.png</normaloff>famille.png</iconset>
+   </property>
+   <property name="text">
+    <string>Famille</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+ <slots>
+  <signal>signal_entrepot()</signal>
+  <slot>slotMP_entrepot()</slot>
+ </slots>
+</ui>
