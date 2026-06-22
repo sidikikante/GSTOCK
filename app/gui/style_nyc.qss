@@ -1,127 +1,128 @@
 /* ==========================================
-   1. FENÊTRES ET CONTENANTS GENERAUX
+   1. FENÊTRE ET CONTENEURS (FOND DE L'IMAGE)
    ========================================== */
 QMainWindow, QDialog {
-    background-color: #121212; /* Noir asphalte très sombre */
+    background-color: #0F1319; /* Le bleu-noir nuit exact de l'image */
 }
 
-/* Style de vos 4 cartes d'action principales */
-QFrame#carte_action {
-    background-color: #1E1E1E; /* Gris brique */
-    border: 1px solid #2D2D2D;
-    border-radius: 12px;
+/* Vos cartes de statistiques et la barre latérale */
+QFrame#sidebar, QFrame#carte_action {
+    background-color: #141A23; /* Le gris-bleu sombre des blocs */
+    border: 1px solid #1E2631; /* La fine bordure de séparation */
+    border-radius: 8px; /* Les angles arrondis modernes */
 }
 
+/* L'effet de survol : la carte s'illumine au passage de la souris */
 QFrame#carte_action:hover {
-    background-color: #242424;
-    border: 1px solid #FFCC00; /* Allumage Jaune Taxi au survol */
+    background-color: #1A222D;
+    border: 1px solid #FFCC00; /* Le jaune néon de l'image */
 }
 
-/* Barre latérale ou panneaux d'information */
-QFrame#sidebar {
-    background-color: #0A0A0A;
-    border-right: 1px solid #222222;
+/* Barre supérieure (Top Bar) */
+QFrame#topbar {
+    background-color: #141A23;
+    border-bottom: 1px solid #1E2631;
 }
 
 /* ==========================================
-   2. TEXTES ET TITRES (QLABEL)
+   2. STYLES DES TEXTES (QLABEL)
    ========================================== */
 QLabel {
-    color: #FFFFFF;
+    color: #8C9BAE; /* Le gris-bleu très doux de l'image pour les textes */
     font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
     font-size: 13px;
 }
 
-QLabel#titre_carte {
+/* Les grands compteurs (Ex: Le chiffre 18654) */
+QLabel#chiffre_jaune {
+    color: #FFCC00; /* Le jaune néon très vif de la photo */
+    font-size: 26px;
     font-weight: bold;
-    font-size: 15px;
-    color: #FFCC00; /* Titres de cartes directement en Jaune */
 }
 
-QLabel#sous_titre {
-    color: #A0A0A0;
-    font-size: 11px;
-}
-
-/* ==========================================
-   3. CHAMP DE SAISIE ET RECHERCHE (QLINEEDIT)
-   ========================================== */
-QLineEdit {
-    background-color: #1E1E1E;
-    color: #FFFFFF;
-    border: 1px solid #3E3E3E;
-    border-radius: 6px;
-    padding: 6px 10px;
-    selection-background-color: #FFCC00;
-    selection-color: #000000;
-}
-
-QLineEdit:focus {
-    border: 1px solid #FFCC00; /* Le champ s'entoure de jaune quand on tape dedans */
+/* Les titres des sections (Ex: "Counter", "Statistics") */
+QLabel#titre_carte {
+    color: #FFFFFF; /* Blanc pur pour faire ressortir les titres */
+    font-weight: bold;
+    font-size: 14px;
 }
 
 /* ==========================================
-   4. LES BOUTONS CLASSIQUES (QPUSHBUTTON)
+   3. BOUTONS DE NAVIGATION (QPUSHBUTTON)
    ========================================== */
 QPushButton {
-    background-color: #1E1E1E;
-    color: #FFFFFF;
-    border: 1px solid #3E3E3E;
-    border-radius: 6px;
-    padding: 8px 16px;
+    background-color: transparent;
+    color: #8C9BAE;
+    text-align: left;
+    padding: 10px 15px;
+    border: none;
+    font-size: 13px;
     font-weight: 500;
 }
 
 QPushButton:hover {
-    background-color: #2D2D2D;
-    border: 1px solid #FFFFFF;
-}
-
-/* Bouton d'action prioritaire (ex: "Enregistrer le produit") */
-QPushButton#btn_principal {
-    background-color: #FFCC00;
-    color: #000000;
+    color: #FFCC00;
     font-weight: bold;
-    border: none;
 }
 
-QPushButton#btn_principal:hover {
-    background-color: #E6B800;
+QPushButton#btn_actif {
+    color: #FFCC00;
+    font-weight: bold;
 }
 
 /* ==========================================
-   5. LES TABLEAUX D'INVENTAIRE (QTABLEVIEW / QTREEVIEW)
+   4. DESIGN DU CALENDRIER (QCALENDARWIDGET) - AJOUT COMPLET
    ========================================== */
-QTableView {
-    background-color: #1E1E1E;
-    color: #FFFFFF;
-    gridline-color: #2D2D2D;
-    border: 1px solid #2D2D2D;
+QCalendarWidget {
+    background-color: #141A23;
+    border: 1px solid #1E2631;
     border-radius: 8px;
-    selection-background-color: #FFCC00;
+}
+
+/* Barre du haut (Mois et Année) */
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+    background-color: #141A23;
+    border-bottom: 1px solid #1E2631;
+}
+
+/* Les boutons flèches pour changer de mois */
+QCalendarWidget QToolButton {
+    color: #FFFFFF;
+    background-color: transparent;
+    border: none;
+    font-weight: bold;
+}
+QCalendarWidget QToolButton:hover {
+    color: #FFCC00;
+}
+
+/* Les jours de la semaine (Sun, Mon, Tue...) */
+QCalendarWidget QHeaderView::section {
+    background-color: #141A23;
+    color: #FFCC00; /* Jaune néon pour les jours de la semaine */
+    border: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+/* Les cases des jours du mois */
+QCalendarWidget QAbstractItemView {
+    background-color: #141A23;
+    color: #8C9BAE;
+    selection-background-color: #FFCC00; /* Le jour sélectionné s'allume en jaune exact comme sur l'image */
     selection-color: #000000;
 }
 
-/* En-tête du tableau (Nom, Code-barres, Prix...) */
-QHeaderView::section {
-    background-color: #0A0A0A;
-    color: #A0A0A0;
-    padding: 6px;
-    border: none;
-    border-bottom: 1px solid #2D2D2D;
-    font-weight: bold;
+/* ==========================================
+   5. BARRE DE RECHERCHE DU HAUT (QLINEEDIT)
+   ========================================== */
+QLineEdit#barre_recherche {
+    background-color: #0F1319;
+    color: #FFFFFF;
+    border: 1px solid #1E2631;
+    border-radius: 6px;
+    padding: 5px 10px;
 }
-
-/* Barre de défilement (Scrollbar) pour rester dans le thème sombre */
-QScrollBar:vertical {
-    border: none;
-    background: #121212;
-    width: 10px;
-}
-QScrollBar::handle:vertical {
-    background: #333333;
-    border-radius: 5px;
-}
-QScrollBar::handle:vertical:hover {
-    background: #FFCC00;
+QLineEdit#barre_recherche:focus {
+    border: 1px solid #FFCC00;
 }
