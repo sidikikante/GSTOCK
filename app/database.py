@@ -1,10 +1,10 @@
 import os
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
-from dotenv import load_file
+from dotenv import load_dotenv
 
 # Charger les variables du fichier secret .env
-load_file()
+load_dotenv()
 
 # Récupérer les informations de connexion de manière sécurisée
 DB_USER = os.getenv("DB_USER")
