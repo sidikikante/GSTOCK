@@ -6,11 +6,14 @@ QMainWindow, QDialog {
 }
 
 /* Vos cartes de statistiques et la barre latérale */
-QFrame#sidebar, QFrame#carte_action {
+QFrame#sidebar_menu, QFrame#carte_action {
     background-color: #141A23; /* Le gris-bleu sombre des blocs */
     border: 1px solid #1E2631; /* La fine bordure de séparation */
     border-radius: 8px; /* Les angles arrondis modernes */
 }
+
+
+
 
 /* L'effet de survol : la carte s'illumine au passage de la souris */
 QFrame#carte_action:hover {
@@ -56,7 +59,7 @@ QPushButton {
     text-align: left;
     padding: 10px 15px;
     border: none;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 500;
 }
 
