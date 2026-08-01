@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>1048</width>
-    <height>742</height>
+    <width>1130</width>
+    <height>832</height>
    </rect>
   </property>
   <property name="sizePolicy">
@@ -29,7 +29,7 @@
       <x>10</x>
       <y>50</y>
       <width>161</width>
-      <height>531</height>
+      <height>511</height>
      </rect>
     </property>
     <property name="frameShape">
@@ -77,7 +77,7 @@
       <string>CATÉGORIES</string>
      </property>
     </widget>
-    <widget class="QPushButton" name="btn_nav_PRODUITS">
+    <widget class="QPushButton" name="btn_menu_produits">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -95,7 +95,7 @@
       <string>PRODUITS</string>
      </property>
     </widget>
-    <widget class="QPushButton" name="btn_nav_DASHBOARD">
+    <widget class="QPushButton" name="btn_menu_dashboard">
      <property name="geometry">
       <rect>
        <x>10</x>
@@ -132,222 +132,273 @@
      </property>
     </widget>
    </widget>
-   <widget class="QFrame" name="frame_ES">
+   <widget class="QStackedWidget" name="stackedWidget_menu">
     <property name="geometry">
      <rect>
-      <x>180</x>
+      <x>190</x>
       <y>50</y>
-      <width>391</width>
-      <height>421</height>
+      <width>931</width>
+      <height>761</height>
      </rect>
     </property>
-    <property name="frameShape">
-     <enum>QFrame::StyledPanel</enum>
+    <property name="currentIndex">
+     <number>0</number>
     </property>
-    <property name="frameShadow">
-     <enum>QFrame::Raised</enum>
-    </property>
-    <widget class="QGroupBox" name="groupBox_2">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>10</y>
-       <width>371</width>
-       <height>191</height>
-      </rect>
-     </property>
-     <property name="title">
-      <string>ENTREES RECENTES</string>
-     </property>
-     <widget class="QTableWidget" name="tableWidget_ENTREE_RECENTES">
-      <property name="geometry">
-       <rect>
-        <x>10</x>
-        <y>20</y>
-        <width>351</width>
-        <height>161</height>
-       </rect>
-      </property>
-      <column>
-       <property name="text">
-        <string>Articles</string>
-       </property>
-       <property name="background">
-        <color>
-         <red>255</red>
-         <green>255</green>
-         <blue>255</blue>
-        </color>
-       </property>
-      </column>
-      <column>
-       <property name="text">
-        <string>Quantité</string>
-       </property>
-      </column>
-     </widget>
-    </widget>
-    <widget class="QGroupBox" name="groupBox_3">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>210</y>
-       <width>371</width>
-       <height>201</height>
-      </rect>
-     </property>
-     <property name="title">
-      <string>SORTIES RECENTES</string>
-     </property>
-     <widget class="QTableWidget" name="tableWidget_SORTIES_RECENTES">
-      <property name="geometry">
-       <rect>
-        <x>10</x>
-        <y>20</y>
-        <width>351</width>
-        <height>171</height>
-       </rect>
-      </property>
-      <column>
-       <property name="text">
-        <string>Articles</string>
-       </property>
-       <property name="background">
-        <color>
-         <red>255</red>
-         <green>255</green>
-         <blue>255</blue>
-        </color>
-       </property>
-      </column>
-      <column>
-       <property name="text">
-        <string>Quanté</string>
-       </property>
-      </column>
-     </widget>
-    </widget>
-   </widget>
-   <widget class="QFrame" name="frame">
-    <property name="geometry">
-     <rect>
-      <x>579</x>
-      <y>50</y>
-      <width>441</width>
-      <height>421</height>
-     </rect>
-    </property>
-    <property name="frameShape">
-     <enum>QFrame::StyledPanel</enum>
-    </property>
-    <property name="frameShadow">
-     <enum>QFrame::Raised</enum>
-    </property>
-    <widget class="QGroupBox" name="groupBox_4">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>210</y>
-       <width>411</width>
-       <height>201</height>
-      </rect>
-     </property>
-     <property name="title">
-      <string>ALERTES RUPTURES (3)</string>
-     </property>
-     <widget class="QTableWidget" name="tableWidget_SORTIES_RECENTES_2">
-      <property name="geometry">
-       <rect>
-        <x>10</x>
-        <y>20</y>
-        <width>391</width>
-        <height>171</height>
-       </rect>
-      </property>
-      <column>
-       <property name="text">
-        <string>Articles</string>
-       </property>
-       <property name="background">
-        <color>
-         <red>255</red>
-         <green>255</green>
-         <blue>255</blue>
-        </color>
-       </property>
-      </column>
-      <column>
-       <property name="text">
-        <string>Quantité</string>
-       </property>
-      </column>
-     </widget>
-    </widget>
-    <widget class="QGroupBox" name="groupBox_5">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>30</y>
-       <width>411</width>
-       <height>161</height>
-      </rect>
-     </property>
-     <property name="title">
-      <string>ETAT DU STOCK</string>
-     </property>
-     <widget class="QLabel" name="label_ETAT_STOCK_val">
+    <widget class="QWidget" name="page_dashboard">
+     <widget class="QFrame" name="frame_DASHBORD">
       <property name="geometry">
        <rect>
         <x>20</x>
-        <y>30</y>
-        <width>341</width>
-        <height>21</height>
+        <y>10</y>
+        <width>881</width>
+        <height>721</height>
        </rect>
       </property>
-      <property name="text">
-       <string>1240 Article au total</string>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
       </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QFrame" name="frame_2">
+       <property name="geometry">
+        <rect>
+         <x>419</x>
+         <y>10</y>
+         <width>441</width>
+         <height>421</height>
+        </rect>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Raised</enum>
+       </property>
+       <widget class="QGroupBox" name="groupBox_4">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>210</y>
+          <width>411</width>
+          <height>201</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>ALERTES RUPTURES (3)</string>
+        </property>
+        <widget class="QTableWidget" name="tableWidget_SORTIES_RECENTES_2">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>20</y>
+           <width>391</width>
+           <height>171</height>
+          </rect>
+         </property>
+         <column>
+          <property name="text">
+           <string>Produits</string>
+          </property>
+          <property name="background">
+           <color>
+            <red>255</red>
+            <green>255</green>
+            <blue>255</blue>
+           </color>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Quantité</string>
+          </property>
+         </column>
+        </widget>
+       </widget>
+       <widget class="QGroupBox" name="groupBox_5">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>20</y>
+          <width>411</width>
+          <height>171</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>ETAT DU STOCK</string>
+        </property>
+        <widget class="QLabel" name="label_ETAT_STOCK_val">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>30</y>
+           <width>341</width>
+           <height>21</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>1240 Produit au total</string>
+         </property>
+        </widget>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_3">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>440</y>
+         <width>841</width>
+         <height>241</height>
+        </rect>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Raised</enum>
+       </property>
+       <widget class="QGroupBox" name="groupBox">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>10</y>
+          <width>821</width>
+          <height>221</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>RAPPORT RAPIDE</string>
+        </property>
+        <widget class="QWidget" name="widget_graphe_flux" native="true">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>20</y>
+           <width>781</width>
+           <height>181</height>
+          </rect>
+         </property>
+        </widget>
+       </widget>
+      </widget>
+      <widget class="QFrame" name="frame_ES">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>10</y>
+         <width>391</width>
+         <height>421</height>
+        </rect>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Raised</enum>
+       </property>
+       <widget class="QGroupBox" name="groupBox_2">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>10</y>
+          <width>371</width>
+          <height>191</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>ENTREES RECENTES</string>
+        </property>
+        <widget class="QTableWidget" name="tableWidget_ENTREE_RECENTES">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>20</y>
+           <width>351</width>
+           <height>161</height>
+          </rect>
+         </property>
+         <column>
+          <property name="text">
+           <string>Produits</string>
+          </property>
+          <property name="background">
+           <color>
+            <red>255</red>
+            <green>255</green>
+            <blue>255</blue>
+           </color>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Quantité</string>
+          </property>
+         </column>
+        </widget>
+       </widget>
+       <widget class="QGroupBox" name="groupBox_3">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>210</y>
+          <width>371</width>
+          <height>201</height>
+         </rect>
+        </property>
+        <property name="title">
+         <string>SORTIES RECENTES</string>
+        </property>
+        <widget class="QTableWidget" name="tableWidget_SORTIES_RECENTES">
+         <property name="geometry">
+          <rect>
+           <x>10</x>
+           <y>20</y>
+           <width>351</width>
+           <height>171</height>
+          </rect>
+         </property>
+         <column>
+          <property name="text">
+           <string>Produits</string>
+          </property>
+          <property name="background">
+           <color>
+            <red>255</red>
+            <green>255</green>
+            <blue>255</blue>
+           </color>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Quanté</string>
+          </property>
+         </column>
+        </widget>
+       </widget>
+      </widget>
      </widget>
     </widget>
+    <widget class="QWidget" name="page_produits"/>
+    <widget class="QWidget" name="page_Categorie"/>
+    <widget class="QWidget" name="page_Moivements"/>
+    <widget class="QWidget" name="page_Configuration"/>
    </widget>
-   <widget class="QFrame" name="frame_2">
+   <widget class="QLabel" name="titre_action">
     <property name="geometry">
      <rect>
-      <x>180</x>
-      <y>480</y>
-      <width>841</width>
-      <height>241</height>
+      <x>310</x>
+      <y>20</y>
+      <width>561</width>
+      <height>31</height>
      </rect>
     </property>
-    <property name="frameShape">
-     <enum>QFrame::StyledPanel</enum>
+    <property name="styleSheet">
+     <string notr="true">color: rgb(255, 0, 0);</string>
     </property>
-    <property name="frameShadow">
-     <enum>QFrame::Raised</enum>
+    <property name="text">
+     <string>titre</string>
     </property>
-    <widget class="QGroupBox" name="groupBox">
-     <property name="geometry">
-      <rect>
-       <x>10</x>
-       <y>10</y>
-       <width>821</width>
-       <height>221</height>
-      </rect>
-     </property>
-     <property name="title">
-      <string>RAPPORT RAPIDE</string>
-     </property>
-     <widget class="QWidget" name="widget_graphe_flux" native="true">
-      <property name="geometry">
-       <rect>
-        <x>20</x>
-        <y>20</y>
-        <width>781</width>
-        <height>181</height>
-       </rect>
-      </property>
-     </widget>
-    </widget>
    </widget>
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
