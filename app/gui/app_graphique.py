@@ -19,11 +19,6 @@ class FenetreProduit(QWidget):
         else:
             print(f"[Erreur] Le fichier UI est introuvable : {chemin_ui}")
 
-        # 2. AJOUT : Uniformisation de la police à 13pt pour toute la vue
-        #`police = self.font()
-       # police.setPointSize(13)
-        #self.setFont(police)
-
         # Initialisation de la logique de filtrage (existant)
         self.setup_filtres()
         
