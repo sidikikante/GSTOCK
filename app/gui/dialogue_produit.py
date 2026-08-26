@@ -10,7 +10,7 @@ class DialogueProduit(QDialog):
         
         # Chargement de l'interface .ui
         chemin_actuel = os.path.dirname(os.path.abspath(__file__))
-        chemin_ui = os.path.join(chemin_actuel, "fiche_produits.ui")
+        chemin_ui = os.path.join(chemin_actuel, "dialogue_produit.ui")
         
         if os.path.exists(chemin_ui):
             loadUi(chemin_ui, self)

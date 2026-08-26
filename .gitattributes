@@ -1,2 +1,21 @@
-# Auto detect text files and perform LF normalization
+# Détection automatique globale
 * text=auto
+
+# Forcer la normalisation LF pour le code source et les interfaces
+*.py text eol=lf
+*.ui text eol=lf
+*.qss text eol=lf
+*.json text eol=lf
+*.env.example text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Déclarer explicitement les binaires (protection contre la corruption)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.svg binary
+*.sqlite3 binary
+*.db binary
+*.pyc binary
