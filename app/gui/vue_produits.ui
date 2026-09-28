@@ -9,20 +9,14 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>895</width>
-    <height>501</height>
+    <width>1129</width>
+    <height>538</height>
    </rect>
   </property>
   <property name="minimumSize">
    <size>
-    <width>561</width>
-    <height>298</height>
-   </size>
-  </property>
-  <property name="maximumSize">
-   <size>
-    <width>1000</width>
-    <height>590</height>
+    <width>0</width>
+    <height>0</height>
    </size>
   </property>
   <property name="palette">
@@ -165,8 +159,8 @@
     <rect>
      <x>20</x>
      <y>80</y>
-     <width>881</width>
-     <height>321</height>
+     <width>1101</width>
+     <height>341</height>
     </rect>
    </property>
    <property name="baseSize">
@@ -362,13 +356,33 @@ background-color: rgb(255, 255, 255);
      </font>
     </property>
    </column>
+   <column>
+    <property name="text">
+     <string>Saisie par</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Saisie le</string>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+   </column>
   </widget>
   <widget class="QFrame" name="frame_filtre">
    <property name="geometry">
     <rect>
      <x>20</x>
      <y>10</y>
-     <width>881</width>
+     <width>1101</width>
      <height>61</height>
     </rect>
    </property>
@@ -391,7 +405,7 @@ background-color: rgb(255, 255, 255);
    <widget class="QLineEdit" name="lineEdit_txt_recherche_produit">
     <property name="geometry">
      <rect>
-      <x>290</x>
+      <x>360</x>
       <y>12</y>
       <width>381</width>
       <height>31</height>
@@ -401,9 +415,9 @@ background-color: rgb(255, 255, 255);
    <widget class="QPushButton" name="btn_ajouter_produit">
     <property name="geometry">
      <rect>
-      <x>709</x>
+      <x>779</x>
       <y>11</y>
-      <width>171</width>
+      <width>271</width>
       <height>31</height>
      </rect>
     </property>
@@ -412,12 +426,12 @@ background-color: rgb(255, 255, 255);
     </property>
    </widget>
   </widget>
-  <widget class="QFrame" name="frame_total_enregistre">
+  <widget class="QFrame" name="frame">
    <property name="geometry">
     <rect>
      <x>20</x>
-     <y>410</y>
-     <width>881</width>
+     <y>430</y>
+     <width>1101</width>
      <height>81</height>
     </rect>
    </property>
@@ -427,64 +441,70 @@ background-color: rgb(255, 255, 255);
    <property name="frameShadow">
     <enum>QFrame::Raised</enum>
    </property>
-   <widget class="QWidget" name="layoutWidget">
+   <widget class="QPushButton" name="pushButton_Export_Excel">
     <property name="geometry">
      <rect>
-      <x>350</x>
+      <x>770</x>
       <y>20</y>
-      <width>531</width>
-      <height>51</height>
+      <width>141</width>
+      <height>41</height>
      </rect>
     </property>
-    <layout class="QGridLayout" name="gridLayout">
-     <item row="0" column="0">
-      <widget class="QPushButton" name="pushButton_Export_CSV">
-       <property name="text">
-        <string>Exporter CSV</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="1">
-      <widget class="QPushButton" name="pushButton_Export_Excel">
-       <property name="text">
-        <string>Exporter Excel</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="2">
-      <widget class="QPushButton" name="pushButton_Actualiser">
-       <property name="text">
-        <string>Actualiser</string>
-       </property>
-      </widget>
-     </item>
-    </layout>
+    <property name="text">
+     <string>Exporter Excel</string>
+    </property>
    </widget>
-   <widget class="QWidget" name="layoutWidget">
+   <widget class="QLabel" name="label">
     <property name="geometry">
      <rect>
-      <x>11</x>
+      <x>2</x>
       <y>30</y>
-      <width>231</width>
-      <height>21</height>
+      <width>28</width>
+      <height>16</height>
      </rect>
     </property>
-    <layout class="QGridLayout" name="gridLayout_2">
-     <item row="0" column="0">
-      <widget class="QLabel" name="label">
-       <property name="text">
-        <string>Total:</string>
-       </property>
-      </widget>
-     </item>
-     <item row="0" column="1">
-      <widget class="QLabel" name="label_2">
-       <property name="text">
-        <string>3 Références enregistrées</string>
-       </property>
-      </widget>
-     </item>
-    </layout>
+    <property name="text">
+     <string>Total:</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_Export_CSV">
+    <property name="geometry">
+     <rect>
+      <x>590</x>
+      <y>20</y>
+      <width>161</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Exporter CSV</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>30</y>
+      <width>127</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>3 Références enregistrées</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_Actualiser">
+    <property name="geometry">
+     <rect>
+      <x>930</x>
+      <y>20</y>
+      <width>131</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Actualiser</string>
+    </property>
    </widget>
   </widget>
  </widget>
