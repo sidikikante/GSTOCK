@@ -7,7 +7,6 @@ from PyQt6.uic import loadUi
 from app.gui.vue_categories import VueCategories
 from app.gui.vue_produits import VueProduits
 
-
 class MenuPrincipal(QMainWindow):
 
     def __init__(self):
@@ -98,3 +97,4 @@ def lancer_l_interface():
     fenetre = MenuPrincipal()
     fenetre.show()
     sys.exit(app.exec())   
+

@@ -170,7 +170,7 @@ class Ui_Wmenu(object):
         item = self.tableWidget_SORTIES_RECENTES_2.horizontalHeaderItem(1)
         item.setText(_translate("Wmenu", "Quantité"))
         self.groupBox_5.setTitle(_translate("Wmenu", "ETAT DU STOCK"))
-        self.label_ETAT_STOCK_val.setText(_translate("Wmenu", "1240 Produit au total"))
+        self.label_ETAT_STOCK_val.setText(_translate("Wmenu", "1250 Produit au total"))
         self.groupBox.setTitle(_translate("Wmenu", "RAPPORT RAPIDE"))
         self.groupBox_2.setTitle(_translate("Wmenu", "ENTREES RECENTES"))
         item = self.tableWidget_ENTREE_RECENTES.horizontalHeaderItem(0)
